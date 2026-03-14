@@ -5,7 +5,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 
-const API_URL = "http://localhost:3001/api/consultar";
+const API_URL = "https://project-9u5pi.vercel.app/api/consultar";
 
 const DEFAULT_SUGGESTIONS = [
   "¿Cuántas tiendas activas hay en Colombia?",
