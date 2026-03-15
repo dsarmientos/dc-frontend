@@ -4,6 +4,7 @@
 //   OR: npm create vite@latest data-concierge -- --template react && replace src/App.jsx
 
 import { useState, useRef, useEffect, useCallback } from "react";
+import { Analytics } from '@vercel/analytics/react';
 
 const API_URL = "https://project-9u5pi.vercel.app/api/consultar";
 
@@ -650,6 +651,7 @@ export default function App() {
         </div>
 
       </div>
+	    <Analytics />
     </div>
   );
 }
